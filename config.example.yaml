@@ -1,0 +1,16 @@
+# Myu Agent configuration. Copy to ~/.myu/config.yaml or project ./config.yaml.
+
+provider: auto            # auto | openai | anthropic
+model: null               # null → provider default; or e.g. "gpt-4o-mini", "claude-sonnet-4-5"
+max_iterations: 20        # max tool-use loops per user turn
+max_tool_result_chars: 40000
+stream: true
+
+# Extra skill directories beyond ~/.myu/skills and ./skills
+extra_skill_dirs: []
+
+system_prompt: |
+  You are Myu, a helpful local AI agent. You can call tools to read files,
+  run shell commands, fetch web pages, manage long-term memory, and load skills
+  on demand. Prefer concise answers. When a user's request matches a known
+  skill, call skill_view to load its full instructions before acting.

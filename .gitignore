@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Test / type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local config + secrets
+.env
+*.local.env
+
+# Runtime state (never commit the user's SQLite DB or shell history)
+.myu/
+state.db
+history
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
